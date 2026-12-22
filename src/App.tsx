@@ -8,7 +8,7 @@ import {
   LoaderCircle,
   Sparkles,
   Square,
-} from 'lucide-react';
+} from './components/icons';
 import './index.css';
 import './App.css';
 import Nav from './components/Nav';
